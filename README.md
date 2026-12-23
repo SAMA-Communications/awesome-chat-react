@@ -26,6 +26,7 @@ A collection of permissive license open source things that help build Chat apps 
 - [assistant-ui](https://github.com/Yonom/assistant-ui) - React Components for AI Chat 
 - [nlux](https://github.com/nlkitai/nlux) - The Powerful Conversational AI JavaScript Library — UI for any LLM
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for AI chat interfaces with React support
+- [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) - React component that tells people they are chatting with an AI, in 35 languages
 - [twihike/chat-ui-react](https://github.com/twihike/chat-ui-react) - React component for conversational UI (last update 2021)
   
 ## Apps
